@@ -22,3 +22,7 @@ Swift · SwiftUI · TypeScript · React / Next.js · Python · Vercel · Supabas
 - **Plain language.** Software should explain itself to people who aren't technical.
 - **Privacy.** On-device where possible, with no tracking that isn't needed.
 - **Shipping.** Signed builds, live URLs and real users rather than demos.
+
+#### 📫 Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/samueleperrone/)
